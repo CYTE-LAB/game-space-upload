@@ -16,6 +16,14 @@
 
 想换封面时可以直接说「用第 2 张截图做封面，保留角色和标题，另存为 submission-v2.zip」。
 
+## 参加这场 Vibe Jam
+
+[打开 mushenzhen × CYTE 活动页](https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en)。参加本场活动的作者可把下面这段和 `SKILL.md` 一起发给编程助手。
+
+> 请用 game-space-upload 为当前游戏制作本场 Game Jam 的投稿 ZIP。活动链接是 https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en 。在 submission.json 顶层写入 `"topicSlug": "mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours"`。请用实机截图做封面和图标，核对可试玩版本、主题契合、AI 使用、预制内容、署名和备用演示视频链接，并向我确认是否愿意上台演示。不要编造资料或填写账号和队伍 ID。打包后展示封面和待补项，我会自己在网站提交。
+
+只在参加本场活动时使用这个标识。其他活动请换成对应页面的地址，普通投稿省略 `topicSlug`。是否开放投稿和队伍资格以网站为准。
+
 ## 我的游戏适合哪种方式？
 
 | 游戏情况 | 怎么交 |
