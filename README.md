@@ -4,7 +4,7 @@
 
 **你负责确认内容和提交。** 支持 Skill 的编程助手负责读项目、尝试截取实机画面、整理玩法与操作说明、制作封面和图标，并在本地打包。它不会替你登录或发布作品。
 
-[下载整套工具](https://github.com/wilsoniu/game-space-upload/archive/refs/heads/open-source.zip) · [查看 SKILL.md](./SKILL.md) · [打开投稿页](https://game-space.app/submit)
+[下载整套工具](https://github.com/CYTE-LAB/game-space-upload/archive/refs/heads/open-source.zip) · [查看 SKILL.md](./SKILL.md) · [打开投稿页](https://game-space.app/submit)
 
 ## 第一次使用
 
@@ -25,7 +25,7 @@
 | Unity、Unreal、Godot 原生客户端或大型作品 | 投稿包只放图文资料。自行上传本体，在第 3 步填下载链接与平台（`drive`）或商店链接（`store_only`）。 |
 | 还未发布 | 可用 `coming_soon` 和 `url` 准备图文资料。活动投稿需提供可试玩的作品。 |
 
-参加 Game Jam 时，给助手活动页面链接，并确认玩法、主题契合、AI 使用、预制内容、署名、60 秒以内的备用演示视频 HTTPS 链接。线下活动还要确认是否愿意上台演示。队伍归属由网站核对，无需填写数据库 ID。
+参加 Game Jam 时，给助手活动页面链接，并确认玩法、主题契合、AI 使用、预制内容和素材署名。录屏链接选填，已有录屏无需再提供备用链接。线下活动还要确认是否愿意上台演示。队伍归属由网站核对，无需填写数据库 ID。
 
 ## 生成的投稿包
 
@@ -47,7 +47,7 @@ submission.zip
 已将 [SKILL.md](./SKILL.md) 里的 Python 脚本和 JSON 示例单独放在仓库根目录。脚本只处理明确指定的文件。手动使用时自行准备截图、填写资料，并先确认电脑上有 Python 3 和 Pillow。
 
 ```bash
-git clone --branch open-source --single-branch https://github.com/wilsoniu/game-space-upload.git
+git clone --branch open-source --single-branch https://github.com/CYTE-LAB/game-space-upload.git
 cd game-space-upload
 mkdir my-submission
 cd my-submission
