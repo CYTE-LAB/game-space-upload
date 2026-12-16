@@ -4,7 +4,7 @@
 
 **你负责确认内容和提交。** 支持 Skill 的编程助手负责读项目、尝试截取实机画面、整理玩法与操作说明、制作封面和图标，并在本地打包。它不会替你登录或发布作品。
 
-[下载整套工具](https://github.com/wilsoniu/game-space-upload/archive/refs/heads/open-source.zip) · [查看 SKILL.md](./SKILL.md) · [打开投稿页](https://game-space.app/submit)
+[下载整套工具](https://github.com/CYTE-LAB/game-space-upload/archive/refs/heads/open-source.zip) · [查看 SKILL.md](./SKILL.md) · [打开投稿页](https://game-space.app/submit)
 
 ## 第一次使用
 
@@ -47,7 +47,7 @@ submission.zip
 已将 [SKILL.md](./SKILL.md) 里的 Python 脚本和 JSON 示例单独放在仓库根目录。脚本只处理明确指定的文件。手动使用时自行准备截图、填写资料，并先确认电脑上有 Python 3 和 Pillow。
 
 ```bash
-git clone --branch open-source --single-branch https://github.com/wilsoniu/game-space-upload.git
+git clone --branch open-source --single-branch https://github.com/CYTE-LAB/game-space-upload.git
 cd game-space-upload
 mkdir my-submission
 cd my-submission
