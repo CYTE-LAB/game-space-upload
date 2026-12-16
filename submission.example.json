@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "playLinkMode": "drive",
+  "form": {
+    "localizations": [
+      {"lang":"en","title":"Tide Garden","description":"Plant coral before the tide turns. Click to place a reef."},
+      {"lang":"zh-Hans","title":"潮汐花园","description":"在退潮前种下珊瑚。点击放置礁石。"}
+    ],
+    "genreKeys": ["puzzle"],
+    "gameStatus": "published",
+    "drive_link": "https://example.org/download",
+    "drive_platforms": ["windows"],
+    "dev_tools": [],
+    "detail_intro": "A short single-player puzzle game."
+  }
+}

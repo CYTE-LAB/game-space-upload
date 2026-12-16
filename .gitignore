@@ -1,0 +1,5 @@
+my-submission/
+submission.json
+*.zip
+.DS_Store
+__pycache__/
