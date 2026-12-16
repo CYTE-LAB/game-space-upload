@@ -1,41 +1,70 @@
-# Game-space 投稿助手
+# Game-space 投稿助手 · Game-space Submission Skill
 
-把一个游戏项目整理成可在 [Game-space 投稿页](https://game-space.app/submit) 导入的 `submission.zip`。适合 Game Jam 交稿，也适合独立游戏作者准备作品页。支持中文和英文。
+[中文指南](#中文指南) · [English guide](#english-guide) · [下载工具 / Download](https://github.com/CYTE-LAB/game-space-upload/archive/refs/heads/open-source.zip) · [SKILL.md](./SKILL.md)
 
-**你负责确认内容和提交。** 支持 Skill 的编程助手负责读项目、尝试截取实机画面、整理玩法与操作说明、制作封面和图标，并在本地打包。它不会替你登录或发布作品。
+用游戏项目和实机截图，在本地制作可导入 Game-space 的投稿包。
 
-[下载整套工具](https://github.com/CYTE-LAB/game-space-upload/archive/refs/heads/open-source.zip) · [查看 SKILL.md](./SKILL.md) · [打开投稿页](https://game-space.app/submit)
+Turn your project and gameplay screenshots into a Game-space submission ZIP on your computer.
 
-## 第一次使用
+## 中文指南
 
-1. 下载上面的工具 ZIP 并解压。在编程助手中打开**你自己的游戏项目**，将解压后的 `SKILL.md` 作为附件交给助手。若工具支持安装本地 Skill，也可以将整个目录命名为 `game-space-upload` 后按工具说明导入。
-2. 复制下面这段话。若游戏无法在本机运行，附上 2–4 张干净、不同场景的实机截图。
-3. 检查助手交付的封面、图标和文字。进入 [投稿页](https://game-space.app/submit)，在第一步导入生成的 **`submission.zip`**，核对后自行提交。GitHub 下载的工具 ZIP 不能直接用于投稿。
+1. **下载并解压**上面的工具包。在编程助手中打开你自己的游戏项目，附上 [SKILL.md](./SKILL.md)。如果助手支持本地 Skill，也可以将解压目录改名为 `game-space-upload` 后按其说明导入。
+2. **选一段提示词**发给助手。它会查看项目、尝试运行游戏并截图，整理中英文介绍、封面和图标。游戏无法在本机运行时，请附上 2–4 张不同场景的实机截图。
+3. **检查后提交**。打开 [Game-space 投稿页](https://game-space.app/submit)，在第一步导入助手生成的 **`submission.zip`**，核对内容后自行提交。请保留从 GitHub 下载的工具包供下次使用，别把它当成投稿包。
 
-> 请按附件里的 game-space-upload Skill 为当前游戏准备 Game-space 投稿包。先检查项目和运行方式，尽量进入实际可玩场景，截取 2–4 张不同画面。整理中英文标题、玩法、操作和已确认的署名，生成封面、图标及 submission.zip。缺少的信息一次问我。请展示封面预览，告诉我 ZIP 的位置和还需要补填的字段。不要登录或发布。
+### 参加 mushenzhen × CYTE Vibe Jam
 
-想换封面时可以直接说「用第 2 张截图做封面，保留角色和标题，另存为 submission-v2.zip」。
+[打开活动页](https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en)，把下面这段和 `SKILL.md` 一起发给助手。
 
-## 参加这场 Vibe Jam
+> 请用 game-space-upload 为我的游戏准备本次 Vibe Jam 投稿包。活动链接是 https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en 。请在 submission.json 顶层写入 `"topicSlug": "mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours"`。请整理中英文标题、玩法和操作说明，用实机画面制作封面和图标。向我一次确认试玩方式、作品如何呼应主题、AI 使用、预制内容、署名、60 秒以内备用演示视频的 HTTPS 链接，以及是否愿意上台演示。不要编造信息或填写账号和队伍 ID。请在本地生成 submission.zip，给我看封面并列出待补项。我会自己登录和提交。
 
-[打开 mushenzhen × CYTE 活动页](https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en)。参加本场活动的作者可把下面这段和 `SKILL.md` 一起发给编程助手。
+仅本场活动使用这个标识。其他活动请改用对应活动页，普通投稿省略 `topicSlug`。网站会核对投稿时间和队伍资格。
 
-> 请用 game-space-upload 为当前游戏制作本场 Game Jam 的投稿 ZIP。活动链接是 https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en 。在 submission.json 顶层写入 `"topicSlug": "mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours"`。请用实机截图做封面和图标，核对可试玩版本、主题契合、AI 使用、预制内容、署名和备用演示视频链接，并向我确认是否愿意上台演示。不要编造资料或填写账号和队伍 ID。打包后展示封面和待补项，我会自己在网站提交。
+### 普通投稿
 
-只在参加本场活动时使用这个标识。其他活动请换成对应页面的地址，普通投稿省略 `topicSlug`。是否开放投稿和队伍资格以网站为准。
+> 请按附件中的 game-space-upload Skill 为当前游戏准备 Game-space 投稿包。先查看运行说明，进入可玩场景，截取 2–4 张不同画面。整理中英文标题、玩法、操作和已确认的署名，生成封面、图标及 submission.zip。缺少的信息一次问我。请展示封面预览，说明 ZIP 的位置和待补字段。不要登录或发布。
 
-## 我的游戏适合哪种方式？
+想换封面可以说「用第 2 张截图做封面，保留角色和标题，另存为 submission-v2.zip」。
 
-| 游戏情况 | 怎么交 |
+### 选择试玩方式
+
+| 游戏情况 | 如何准备 |
 | --- | --- |
-| 已有在线试玩页 | 提供公开 HTTPS 试玩链接，选择 `url`。 |
-| 单文件 HTML 或小型网页游戏 | 选择 `zip`，可附自包含 HTML 或最终静态导出 ZIP。内部 ZIP 根目录应有唯一的 `index.html`，资源使用相对路径。 |
-| Unity、Unreal、Godot 原生客户端或大型作品 | 投稿包只放图文资料。自行上传本体，在第 3 步填下载链接与平台（`drive`）或商店链接（`store_only`）。 |
-| 还未发布 | 可用 `coming_soon` 和 `url` 准备图文资料。活动投稿需提供可试玩的作品。 |
+| 已有在线试玩页 | 选择 `url`，提供公开 HTTPS 试玩链接。 |
+| 单个 HTML 或小型网页游戏 | 选择 `zip`，附自包含 HTML 或静态导出 ZIP。内层 ZIP 根目录放唯一的 `index.html`，资源用相对路径。 |
+| 原生客户端或大型作品 | 只打包图文。游戏本体单独上传，第 3 步填下载链接与平台（`drive`）或商店链接（`store_only`）。 |
+| 尚未发布 | 使用 `coming_soon` 和 `url` 准备图文。活动投稿需要可玩版本。 |
 
-参加 Game Jam 时，给助手活动页面链接，并确认玩法、主题契合、AI 使用、预制内容、署名、60 秒以内的备用演示视频 HTTPS 链接。线下活动还要确认是否愿意上台演示。队伍归属由网站核对，无需填写数据库 ID。
+## English guide
 
-## 生成的投稿包
+1. **Download and unzip** the toolkit above. Open your game project in a coding assistant and attach [SKILL.md](./SKILL.md). If your assistant supports local skills, you can also rename the extracted folder to `game-space-upload` and import it following the assistant’s instructions.
+2. **Choose a prompt below.** The assistant inspects your project, tries to run the game and capture gameplay, then prepares the listing, cover and icon. If it can’t run the game locally, provide 2–4 screenshots from different playable scenes.
+3. **Review and submit.** Import the generated **`submission.zip`** in step 1 on the [Game-space submission page](https://game-space.app/submit). Check the details and submit it yourself. Keep the GitHub download for future use. It contains the tools, so uploading it as your entry won’t work.
+
+### Enter the mushenzhen × CYTE Vibe Jam
+
+[Open the event page](https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en). Send this prompt with `SKILL.md`.
+
+> Use game-space-upload to prepare my game for the Vibe Jam at https://game-space.app/topics/mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours?lang=en . Set the top-level field `"topicSlug": "mushenzhen-vibe-jam-cyte-build-a-game-in-8-hours"` in submission.json. Prepare English and Simplified Chinese titles, gameplay and controls, and make the cover and icon from actual gameplay. Ask me in one message about anything missing, including the playable build or link, how the game fits the theme, AI use, prebuilt assets, credits, an HTTPS backup video link (up to 60 seconds), and whether I want to present on stage. Don’t invent facts or include account or team IDs. Create submission.zip locally, show me the cover and list anything I still need to supply. I’ll sign in and submit it myself.
+
+Use this slug only for this event. For another jam, provide its event page. Omit `topicSlug` for a regular submission. The website checks the submission window and team eligibility.
+
+### Regular submission
+
+> Use the attached game-space-upload Skill to prepare a Game-space submission for my current game. Check the run instructions, enter a playable scene and capture 2–4 distinct screenshots. Write the title, gameplay description and controls in English and Simplified Chinese, and include verified credits. Make the cover, icon and submission.zip. Ask about any missing facts together. Show me the cover, the ZIP location and any fields I still need to complete. Don’t sign in or publish anything.
+
+To change the cover, try “Use screenshot 2, keep the character and title visible, and save the new package as submission-v2.zip.”
+
+### Choose how people will play
+
+| Game | What to provide |
+| --- | --- |
+| Playable online | Choose `url` and provide a public HTTPS play link. |
+| Single HTML file or small web game | Choose `zip` and include a self-contained HTML file or a static web export ZIP with one root `index.html` and relative asset paths. |
+| Native or large build | Package only the listing and images. Upload the build separately. In step 3, provide a download URL and platforms (`drive`) or a store link (`store_only`). |
+| Coming soon | Use `coming_soon` with `url` for listing materials. Jam entries need a playable version. |
+
+## 投稿包内容 / Package contents
 
 ```text
 submission.zip
@@ -44,15 +73,26 @@ submission.zip
 ├── cover.jpg            940 × 430
 ├── screenshot-01.jpg
 ├── screenshot-02.jpg
-├── background.jpg       可选
-└── game.html            可选，也可以是 game.zip，二选一
+├── background.jpg       可选 / optional
+└── game.html            可选，也可用 game.zip / optional, or game.zip
 ```
 
-外层 ZIP 使用扁平的小写文件名，压缩前后均不超过 16 MiB。每张图不超过 4 MiB，截图 1–12 张。内层网页 ZIP 最多 128 项，压缩后最多 8 MiB，解压后最多 16 MiB，单文件最多 8 MiB。过大时可单独上传合规的网页包，或使用外部试玩链接。
+| 项目 / Item | 上限 / Limit |
+| --- | --- |
+| 投稿 ZIP / Submission ZIP | 16 MiB，压缩前后均适用 / both packed and unpacked |
+| 图片 / Images | 每张 4 MiB，1–12 张截图 / 4 MiB per image, 1–12 screenshots |
+| 网页 ZIP / Web build ZIP | 128 项，压缩后 8 MiB，解压后 16 MiB，每项 8 MiB / 128 entries, 8 MiB packed, 16 MiB unpacked, 8 MiB per file |
+| `submission.json` | UTF-8，最多 60,000 字节 / UTF-8, up to 60,000 bytes |
 
-## 可选 · 自己运行打包脚本
+外层 ZIP 的文件名使用小写，直接放在根目录。若合并后过大，可在第 3 步单独上传符合限制的网页包。网页包本身超限时，请使用外部试玩链接。
 
-已将 [SKILL.md](./SKILL.md) 里的 Python 脚本和 JSON 示例单独放在仓库根目录。脚本只处理明确指定的文件。手动使用时自行准备截图、填写资料，并先确认电脑上有 Python 3 和 Pillow。
+Keep lowercase filenames at the root of the outer ZIP. If the combined package is too large, upload the qualifying web build separately in step 3. If the web build itself exceeds the limits, provide an external play link.
+
+## 手动打包 / Manual packaging
+
+可选步骤。准备好 Python 3 和 Pillow，再使用 [打包脚本](./pack.py) 和 [示例资料](./submission.example.json)。脚本只处理指定文件，不会自己截图或生成文案。
+
+This step is optional. Use Python 3 and Pillow with the [packaging script](./pack.py) and [sample listing](./submission.example.json). The script processes the files you supply. Capture your own screenshots and write the listing first.
 
 ```bash
 git clone --branch open-source --single-branch https://github.com/CYTE-LAB/game-space-upload.git
@@ -62,20 +102,28 @@ cd my-submission
 cp ../submission.example.json submission.json
 ```
 
-将真实资料填入 `submission.json`，替换示例中的虚构游戏和下载地址。将两张截图复制到当前目录并命名为 `frame1.png`、`frame2.png`，然后执行
+用真实资料替换 `submission.json` 中的虚构游戏和示例链接。将截图复制到当前目录，命名为 `frame1.png` 和 `frame2.png`，执行以下命令。
+
+Replace the fictional game and example URL in `submission.json` with your details. Copy two gameplay screenshots into the current folder as `frame1.png` and `frame2.png`, then run the command below.
 
 ```bash
 python3 ../pack.py frame1.png frame2.png
 ```
 
-可用 `--cover art.png`、`--icon logo.png` 或 `--background bg.png` 指定图片。网页模式先将 `playLinkMode` 改为 `zip` 并移除下载示例字段，再运行
+自定义图片可加 `--cover art.png`、`--icon logo.png` 或 `--background bg.png`。附网页包时，先将 `playLinkMode` 改成 `zip` 并移除下载示例字段，再运行下面的命令。
+
+To supply custom images, add `--cover art.png`, `--icon logo.png` or `--background bg.png`. To include a web build, set `playLinkMode` to `zip`, remove the example download fields and run the following command.
 
 ```bash
 python3 ../pack.py frame1.png frame2.png --web dist.zip --output submission-web.zip
 ```
 
-脚本拒绝覆盖已有文件。它会做基础尺寸、大小和 ZIP 完整性检查。请自行检查素材授权、裁切、链接、可玩性和活动必填项，最终以网站校验为准。不要把项目仓库、密钥、私有配置、安装程序或视频本体装进投稿包。
+脚本会检查基本大小限制和 ZIP 完整性，且不会覆盖已有文件。请自行核对素材授权、图片裁切、试玩链接和活动必填项。不要放入项目仓库、密钥、私有配置、安装包或演示视频原文件。
 
-## 许可
+The script checks basic size limits and ZIP integrity and won’t overwrite an existing file. Check artwork permissions, crops, playable links and required jam fields before submitting. Leave out the project repository, credentials, private settings, installers and the original demo video.
 
-工具按 [MIT](./LICENSE) 开源。作者自己的游戏、截图、美术和音乐仍归各自权利人所有。
+## 许可 / License
+
+本工具采用 [MIT 许可证](./LICENSE)。游戏、截图、美术和音乐仍归各自权利人所有。
+
+The toolkit uses the [MIT License](./LICENSE). Games, screenshots, artwork and music remain the property of their respective rights holders.
